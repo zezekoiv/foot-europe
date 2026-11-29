@@ -1,0 +1,15 @@
+{
+ "name": "Analyse Foot Europe",
+ "short_name": "Foot Europe",
+ "description": "Classements, analyse du jour et pronostics des 5 grands championnats et de la Ligue des champions.",
+ "lang": "fr",
+ "start_url": "./#accueil",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0d5c36",
+ "theme_color": "#0d5c36",
+ "icons": [
+  {"src": "icon.png", "sizes": "180x180", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+ ]
+}
